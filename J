@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Total Engineer Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Total Engineer Calculator</h1>
+
+  <p>Enter two values:</p>
+
+  <input type="number" id="a" placeholder="Value A">
+  <input type="number" id="b" placeholder="Value B">
+
+  <button onclick="calculate()">Calculate</button>
+
+  <h2 id="result"></h2>
+
+  <script src="script.js"></script>
+</body>
+</html>
